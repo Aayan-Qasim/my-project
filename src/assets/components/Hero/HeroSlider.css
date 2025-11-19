@@ -1,0 +1,104 @@
+.hero-slider {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+
+}
+
+.swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* left side overlay (exact like your image) */
+.left-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 300px; /* width of dark panel */
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+/* circular badge positioned vertically centered in left overlay */
+.left-badge {
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.left-badge img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* swiper navigation arrows and pagination */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  color: #e53935;
+}
+
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.6);
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #e53935;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .whatsapp-btn {
+    width: 50px;
+    height: 50px;
+    bottom: 25px;
+    right: 25px;
+  }
+
+  .whatsapp-icon {
+    font-size: 26px;
+  }
+}
+
+
+/* responsive adjustments */
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 350px;
+  }
+
+  .left-overlay {
+    width: 200px;
+  }
+
+  .left-badge img {
+    width: 80px;
+    height: 80px;
+  }
+}

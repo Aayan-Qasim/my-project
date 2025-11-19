@@ -1,0 +1,111 @@
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f6f6f6;
+    padding: 60px 0;
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    width: 85%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.about-content {
+    flex: 1;
+    min-width: 300px;
+    padding: 40px 35px;
+    border-left: 4px solid #c80000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.about-heading .flag {
+    width: 60px;
+    height: 40px;
+}
+
+.about-heading h2 {
+    font-size: 22px;
+    color: #333;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+
+.about-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.learn-more-btn {
+    background: none;
+    border: 1.5px solid #c80000;
+    color: #c80000;
+    font-weight: 600;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    /* smaller padding */
+    border-radius: 20px;
+    /* smaller radius */
+    width: 100px;
+    height: 50px;
+    /* make width auto */
+    min-width: 120px;
+    /* small but readable size */
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.learn-more-btn:hover {
+    background: #c80000;
+    color: #fff;
+}
+
+.learn-more-btn .icon {
+    font-size: 16px;
+    /* smaller icon */
+}
+
+
+/* --- Right Side Image --- */
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+}

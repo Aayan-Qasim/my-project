@@ -1,0 +1,179 @@
+/* --- Top Info Bar --- */
+.top-bar {
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 40px;
+}
+
+.left-info span {
+  margin-right: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #ddd;
+}
+
+.right-icons svg {
+  margin-left: 15px;
+  cursor: pointer;
+  color: #ccc;
+  transition: color 0.3s;
+}
+.right-icons svg:hover {
+  color: #e50914;
+}
+
+/* --- Main Navbar --- */
+.navbar {
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+}
+
+.brand p {
+  margin: 0;
+  font-size: 12px;
+  color: gray;
+}
+
+/* --- Menu Items --- */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+  margin: 0;
+}
+
+.navbar-menu li {
+  position: relative;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbar-menu a:hover,
+.navbar-menu .active {
+  color: #e50914;
+}
+
+/* Highlighted button */
+.highlight {
+  background: #e50914;
+  color: #fff !important;
+  padding: 8px 15px;
+  border-radius: 3px;
+}
+.highlight:hover {
+  background: black;
+  color: white;
+  /* padding: 10px; */
+  /* border-radius: 6px; */
+  /* transition: 0.3s all ease; */
+}
+
+/* --- Dropdown Styles --- */
+.dropdown .arrow {
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: #fff;
+  list-style: none;
+  padding: 10px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  min-width: 180px;
+  z-index: 1000;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 8px 16px;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-menu li a:hover {
+  background: #f5f5f5;
+  color: #e50914;
+}
+
+/* --- Sticky on Scroll --- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+}
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 200px;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  display: none;
+  z-index: 99;
+}
+
+.dropdown-menu.show {
+  display: block;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #222;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.dropdown-menu li a:hover {
+  background: #d60000;
+  color: #fff;
+}

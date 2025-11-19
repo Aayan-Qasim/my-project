@@ -1,0 +1,142 @@
+.industries-wrapper {
+  background: #f8f8f8;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Top icons section */
+.values-section {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.values-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.values-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 170px;
+  z-index: 1;
+  
+}
+
+.value-item {
+  text-align: center;
+}
+
+.value-item img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+.value-item p {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+/* Bottom industries section */
+.industries-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.industries-left {
+  position: relative;
+  width: 40%;
+}
+
+.industries-left img {
+  width: 100%;
+  border-radius: 4px;
+  display: block;
+}
+
+.industries-text {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  font-weight: 600;
+  
+}
+
+.industries-text h2 {
+  font-size: 4rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.industries-text p {
+  font-size: 1.6rem;
+  
+}
+
+.industries-right {
+  display: flex;
+  justify-content: space-between;
+  width: 55%;
+}
+
+.industries-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.industries-right li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.industries-right li::before {
+  content: "●";
+  position: absolute;
+  left: 0;
+  color: #d32f2f;
+  font-size: 0.7rem;
+  top: 4px;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .values-container {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .industries-section {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .industries-left,
+  .industries-right {
+    width: 100%;
+  }
+
+  .industries-right {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
